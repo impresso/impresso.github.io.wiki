@@ -3,7 +3,6 @@ id: 2026-10-22-php-security-advisory
 severity: error
 title: "⚠️ Impresso currently not available ⚠️"
 dismissible: false
-active: false
 ---
 
 Following a critical security advisory for PHP issued on 21 October 2026
