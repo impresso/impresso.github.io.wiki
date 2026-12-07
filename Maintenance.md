@@ -1,15 +1,14 @@
 ---
-id: 2026-10-22-php-security-advisory
+id: 2026-12-07-maintenance
 severity: error
-title: "⚠️ Impresso currently not available ⚠️"
+title: "⚠️ Scheduled Maintenance: Impresso is currently unavailable ⚠️"
 dismissible: false
-active: false
+active: true
 ---
 
-Following a critical security advisory for PHP issued on 21 October 2026
-(CVE-2026-109618 and CVE-2026-109619), Impresso is currently not available as a
-precaution until fixes have been applied and verified.
+To bring you exciting new features ahead of the holiday season, our servers are undergoing scheduled maintenance till December 8 at 11:00.
 
 **No user action is required.**
 
-We will update this notice once the service is back online. Thank you for your patience.
+We will update this notice once the service is back online. 
+We appreciate your patience and look forward to welcoming you back tomorrow!
