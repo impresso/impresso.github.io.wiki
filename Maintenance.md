@@ -2,7 +2,7 @@
 id: 2026-12-07-maintenance
 severity: error
 title: "⚠️ Scheduled Maintenance: Impresso is currently unavailable ⚠️"
-dismissible: false
+dismissible: true
 active: true
 ---
 
